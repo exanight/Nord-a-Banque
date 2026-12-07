@@ -108,13 +108,6 @@ Un script PowerShell de création de comptes pourra être ajouté en option.
 
 ## 8. Réseau et sécurité
 
-| Zone | Réseau | Usage |
-| --- | --- | --- |
-| VLAN 10 | `192.168.10.0/24` | Postes des salariés. |
-| VLAN 20 | `192.168.20.0/24` | Serveurs internes et NAS externe de sauvegarde. |
-| VLAN 40 | `192.168.40.0/24` | DMZ : zone séparée pour le site vitrine. |
-| VLAN 99 | `192.168.99.0/24` | Administration informatique. |
-
 pfSense bloque les échanges entre zones, sauf ceux nécessaires aux services. Les règles seront documentées et testées, notamment pour Active Directory.
 
 Les postes utilisent le DNS de SRV-AD01 et un relais DHCP pour recevoir leur adresse IP.
